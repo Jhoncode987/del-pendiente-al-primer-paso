@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #091b2c;
+  --color-navy-900: #0f2942;
+  --color-navy-800: #163a5f;
+  --color-navy-700: #1e4d7b;
+  --color-navy-100: #e6eef6;
+  --color-navy-50: #f2f6fa;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family:
+    "Inter",
+    "Segoe UI",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Roboto",
+    sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Scrollbar sutil en vista móvil/escritorio */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 41, 66, 0.16);
+  border-radius: 999px;
+}
